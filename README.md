@@ -1,210 +1,160 @@
-
+ 
 <div align="center">
 
-# 🦖 DinoVerse – Escape Across Worlds
+# 🦖 DinoVerse — Escape Across Worlds
 
-### An Epic Dinosaur Endless Runner Adventure
+### 🌌 Run • Jump • Slide • Explore
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=3000&pause=800&color=50E3C2&center=true&vCenter=true&width=650&lines=Run+Across+Different+Worlds;Jump+Over+Obstacles;Collect+Coins+and+Power-Ups;Survive+the+Ultimate+Adventure!" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=23&duration=2500&pause=700&color=00E5FF&center=true&vCenter=true&width=650&lines=Welcome+to+DinoVerse!;Explore+Four+Amazing+Worlds;Run+Beyond+Your+Limits;The+Adventure+Never+Ends!" alt="Typing SVG" />
 
-<br/>
+[![GitHub Pages](https://img.shields.io/badge/PLAY%20GAME-LIVE-00C9A7?style=for-the-badge&logo=github)](https://tochwolf.github.io/DinoVerse/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-![Game](https://img.shields.io/badge/Game-Endless%20Runner-8A2BE2?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-Flask-blue?style=for-the-badge&logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?style=for-the-badge&logo=javascript)
-![HTML5](https://img.shields.io/badge/HTML5-Canvas-orange?style=for-the-badge&logo=html5)
+**A colorful endless-runner adventure through four unique worlds.**
 
 </div>
 
 ---
 
-## 🌌 About DinoVerse
+## ✨ About DinoVerse
 
-**DinoVerse** is a futuristic dinosaur endless runner game developed using HTML, CSS, JavaScript, and Python Flask.
+**DinoVerse** is a browser-based dinosaur endless-runner game where players travel through different environments, avoid obstacles, collect coins, and try to achieve their highest score.
 
-Control your dinosaur, jump over obstacles, slide under hazards, collect rewards, and explore different environments.
+The game combines arcade-style gameplay with a modern, futuristic interface, smooth animations, and immersive visual effects.
 
-The game combines arcade-style gameplay with colorful visuals, animated characters, and immersive background music.
-
----
-
-## 🎮 Game Preview
-
-<div align="center">
-
-<img src="https://media.giphy.com/media/1k0trPCz6ivnV6CZDW/giphy.gif" width="600" alt="Animated dinosaur game illustration"/>
-
-*Run. Jump. Survive. Explore.*
-
-</div>
-
----
-
-## ✨ Features
+## 🎮 Features
 
 | Feature | Description |
 |---|---|
-| 🦖 Dinosaur Animation | Running, jumping and sliding animations |
-| 🌍 Multiple Worlds | Earth, Mars, Moon and Cyber Planet concepts |
-| 🌵 Obstacles | Avoid different obstacles |
-| 🪙 Score System | Earn points during gameplay |
-| 🎵 Background Music | Arcade-style MP3 soundtrack support |
-| ⚡ Increasing Difficulty | Game speed increases with score |
-| ⏸️ Pause & Resume | Pause and continue gameplay |
-| 📱 Responsive Controls | Keyboard and mobile controls |
-| 🏆 High Score | Saves best score using localStorage |
+| 🦖 Dinosaur Animations | Running, jumping and sliding effects |
+| 🌍 Multiple Worlds | Explore four unique environments |
+| 🌵 Obstacles | Avoid obstacles while running |
+| 🪙 Coin Collection | Collect coins during gameplay |
+| ⚡ Power-ups | Discover special gameplay boosts |
+| 🎨 Animated UI | Smooth transitions and interactive buttons |
+| 🌤️ Moving Background | Clouds and parallax scenery |
+| 🏆 Score System | Track your score and best record |
+| 📱 Responsive Design | Play on desktop and mobile |
+| 🔊 Sound Effects | Audio support for gameplay |
 
----
+## 🌎 Explore Four Worlds
 
-## 🪐 Worlds
+| World | Environment | Theme |
+|---|---|---|
+| 🌿 Earth | Green landscapes | Nature |
+| 🔴 Mars | Red desert | Space |
+| 🌙 Moon | Lunar surface | Cosmic |
+| 💜 Cyber | Futuristic neon city | Sci-fi |
+
+## 🎬 Animation Effects
+
+DinoVerse aims to make gameplay feel more dynamic with:
+
+- Dinosaur running animation.
+- Jump and slide transitions.
+- Moving clouds and background layers.
+- Animated obstacles and coins.
+- Particle effects and power-up animations.
+- Smooth world transitions.
+- Button hover and click effects.
+
+## 🕹️ Game Controls
+
+| Action | Keyboard |
+|---|---|
+| Jump | `SPACE` / `↑` |
+| Slide | `↓` |
+| Pause | `P` |
+| Restart | `R` |
+
+## 🛠️ Built With
 
 <div align="center">
-
-| 🌍 Earth | 🔴 Mars |
-|---|---|
-| Natural environment | Red desert environment |
-
-| 🌕 Moon | 🌌 Cyber Planet |
-|---|---|
-| Lunar adventure | Futuristic neon environment |
-
+<img src="https://skillicons.dev/icons?i=html,css,js,github,vscode" alt="Technology stack" />
 </div>
 
----
+- **HTML5** — Game structure.
+- **CSS3** — Styling, responsive layouts and animations.
+- **JavaScript** — Game mechanics, controls and animation logic.
+- **Canvas API** — Rendering gameplay graphics.
+- **Local Storage** — Saving supported game progress.
+- **GitHub Pages** — Static website hosting.
 
-## 🕹️ Controls
-
-| Key | Action |
-|---|---|
-| `SPACE` | Jump |
-| `↑` | Jump |
-| `↓` | Slide |
-| `ESC` | Pause / Resume |
-| `JUMP` | Mobile jump |
-| `SLIDE` | Mobile slide |
-
----
-
-## 🛠️ Technologies Used
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Canvas](https://img.shields.io/badge/HTML5_Canvas-Canvas-green?style=flat-square)
-
-</div>
-
----
-
-## 📁 Project Structure
+## 📂 Project Structure
 
 ```text
 DinoVerse/
 │
-├── app.py
-├── requirements.txt
+├── index.html
+├── style.css
+├── script.js
 ├── README.md
 │
-├── templates/
-│   └── index.html
-│
-└── static/
-    │
-    ├── css/
-    │   └── style.css
-    │
-    ├── js/
-    │   └── game.js
-    │
-    └── audio/
-        └── dinoverse_theme.mp3
+└── assets/
+    ├── images/
+    ├── audio/
+    └── animations/
 ```
 
----
+## 🚀 Run Locally
 
-## ⚙️ Installation & Setup
-
-### 1. Clone the repository
+1. Clone the repository:
 
 ```bash
-git clone https://github.com/USERNAME/DinoVerse.git
+git clone https://github.com/tochWolf/DinoVerse.git
 ```
 
-### 2. Navigate to project folder
+2. Open the project:
 
 ```bash
 cd DinoVerse
 ```
 
-### 3. Install dependencies
+3. Open `index.html` in your browser, or use the VS Code Live Server extension.
 
-```bash
-pip install -r requirements.txt
-```
+## 🌐 Deploy on GitHub Pages
 
-### 4. Run Flask application
+1. Open your GitHub repository.
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**.
+4. Choose the `main` branch.
+5. Select the `/ (root)` folder.
+6. Click **Save**.
 
-```bash
-python app.py
-```
+Your expected game URL:
 
-### 5. Open in browser
+**https://tochwolf.github.io/DinoVerse/**
 
-```text
-http://127.0.0.1:5000
-```
+> GitHub Pages supports static HTML, CSS and JavaScript. A Flask/Python backend requires separate hosting.
 
----
+## 🔮 Future Improvements
 
-## 🎵 Background Music
-
-DinoVerse supports custom arcade-style background music.
-
-Place your MP3 file here:
-
-```text
-static/audio/dinoverse_theme.mp3
-```
-
-The soundtrack should contain energetic 8-bit melodies, electronic beats, and futuristic sounds.
-
----
-
-## 🚀 Future Improvements
-
-- [ ] Character selection system
-- [ ] Dinosaur skins and customization
-- [ ] Four fully developed playable worlds
-- [ ] Coin collection and rewards shop
-- [ ] More power-ups
-- [ ] Mission and achievement system
-- [ ] Global leaderboard
-- [ ] Advanced dinosaur sprite animations
-- [ ] Additional sound effects
-
----
+- [ ] Character selection system.
+- [ ] More dinosaur skins.
+- [ ] Additional worlds and environments.
+- [ ] Advanced particle effects.
+- [ ] Daily missions and achievements.
+- [ ] Global leaderboard.
+- [ ] More soundtracks and sound effects.
 
 ## 👨‍💻 Developer
 
 **Toshik Choudhary**
 
-AI/ML Engineer | Python Developer
-
-- GitHub: [tochWolf](https://github.com/tochWolf)
-- LinkedIn: [Toshik Choudhary](https://linkedin.com/in/toshik-choudhary)
+[![GitHub](https://img.shields.io/badge/GitHub-tochWolf-181717?style=for-the-badge&logo=github)](https://github.com/tochWolf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/toshik-choudhary)
 
 ---
 
 <div align="center">
 
-### 🦖 THANKS FOR PLAYING DINOVERSE!
+### 🌌 Thanks for Visiting DinoVerse!
 
-**Run Beyond Limits. Explore New Worlds.**
+**Keep Running. Keep Exploring. Never Stop!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:50E3C2&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:7B2FF7,100:F107A3&height=120&section=footer" width="100%" alt="Colorful footer" />
 
 </div>
+
