@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DinoVerse — Escape Across Worlds</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">D</span><span>DINO<span class="accent">VERSE</span><small>ESCAPE ACROSS WORLDS</small></span></a><div class="top-right"><span class="online"><i></i> SYSTEM ONLINE</span><button id="soundBtn" class="icon-btn" aria-label="Toggle sound">♫</button></div></header>
+<main>
+<section id="homeScreen" class="screen active">
+  <div class="hero"><div class="eyebrow"><span></span> AN INTERGALACTIC SURVIVAL RUN</div><h1>RUN BEYOND<br><span>EXTINCTION.</span></h1><p class="hero-copy">Four worlds. Endless danger. One unstoppable dinosaur.<br>How far can you run?</p>
+  <div class="hero-actions"><button id="playBtn" class="primary-btn">▶ &nbsp; START RUN</button><button id="worldsBtn" class="secondary-btn">EXPLORE WORLDS</button></div>
+  <div class="stats-row"><div><b id="homeBest">0</b><small>PERSONAL BEST</small></div><div><b id="homeCoins">0</b><small>COINS COLLECTED</small></div><div><b>04</b><small>WORLDS TO CONQUER</small></div></div></div>
+  <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="planet planet-earth"></div><div class="dino-hero">🦖</div><div class="float-chip chip-one">✦  NEW FRONTIER</div><div class="float-chip chip-two">⚡ ENDLESS MODE</div></div>
+  <div class="section-head"><div><span class="eyebrow">CHOOSE YOUR DESTINATION</span><h2>THE WORLDS</h2></div><button id="allWorldsBtn" class="text-btn">VIEW ALL WORLDS ↗</button></div>
+  <div id="worldPreview" class="world-grid"></div>
+</section>
+<section id="worldScreen" class="screen">
+ <div class="section-head"><div><span class="eyebrow">SELECT YOUR BATTLEFIELD</span><h2>CHOOSE A WORLD</h2><p>Each world brings new terrain, hazards and challenges.</p></div><button class="text-btn backBtn">← BACK</button></div>
+ <div id="worldCards" class="world-grid world-grid-large"></div>
+</section>
+<section id="gameScreen" class="screen">
+ <div class="game-top"><div><span class="eyebrow">CURRENT EXPEDITION</span><h2 id="worldTitle">EARTH // JURASSIC WILDS</h2></div><div class="hud"><div><small>SCORE</small><b id="score">0</b></div><div><small>BEST</small><b id="best">0</b></div><div><small>COINS</small><b id="coins">0</b></div><div><small>SHIELD</small><b id="shieldHud">—</b></div></div><button id="pauseBtn" class="icon-btn">Ⅱ</button></div>
+ <div class="game-wrap"><canvas id="gameCanvas" width="1000" height="420" aria-label="Dinosaur runner game"></canvas><div id="gameOverlay" class="game-overlay"><div class="overlay-card"><span class="eyebrow">WORLD READY</span><h2 id="overlayTitle">READY TO RUN?</h2><p id="overlayText">Jump over hazards. Collect energy. Survive the unknown.</p><button id="overlayBtn" class="primary-btn">▶ &nbsp; BEGIN RUN</button></div></div></div>
+ <div class="game-controls"><span><kbd>SPACE</kbd> / <kbd>↑</kbd> JUMP</span><span><kbd>↓</kbd> SLIDE</span><span>TOUCH: TAP TO JUMP · HOLD TO SLIDE</span><button id="quitBtn" class="text-btn">EXIT RUN ↗</button></div>
+ <div class="mobile-controls"><button id="mobileJump">JUMP ↑</button><button id="mobileSlide">SLIDE ↓</button></div>
+</section>
+<section id="endScreen" class="screen end-screen"><span class="eyebrow">EXPEDITION COMPLETE</span><h1 id="endTitle">RUN ENDED</h1><p id="endMessage">The wilds await your return.</p><div class="result-grid"><div><small>FINAL SCORE</small><b id="finalScore">0</b></div><div><small>COINS EARNED</small><b id="finalCoins">0</b></div><div><small>BEST SCORE</small><b id="finalBest">0</b></div></div><div class="hero-actions"><button id="againBtn" class="primary-btn">↻ &nbsp; RUN AGAIN</button><button id="menuBtn" class="secondary-btn">MAIN MENU</button></div></section>
+</main>
+<footer><span>© 2026 DINOVERSE EXPLORATION DIVISION</span><span>BUILT FOR THE FEARLESS <b>✦</b></span></footer>
+<script src="/static/js/worlds.js"></script><script src="/static/js/player.js"></script><script src="/static/js/obstacles.js"></script><script src="/static/js/powerups.js"></script><script src="/static/js/game.js"></script><script src="/static/js/ui.js"></script>
+</body></html>

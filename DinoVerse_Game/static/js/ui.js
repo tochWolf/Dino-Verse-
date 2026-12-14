@@ -1,0 +1,14 @@
+function showScreen(id){document.querySelectorAll(".screen").forEach(s=>s.classList.remove("active"));document.getElementById(id).classList.add("active")}
+function refreshStats(){document.getElementById("homeBest").textContent=localStorage.dinoBest||0;document.getElementById("homeCoins").textContent=localStorage.dinoCoins||0}
+function renderWorlds(){const html=WORLDS.map(w=>`<article class="world-card" data-world="${w.id}" style="--c1:${w.c1};--c2:${w.c2}"><span class="tag">${w.difficulty}</span><span class="world-icon">${w.icon}</span><h3>${w.name}</h3><p>${w.desc}</p></article>`).join("");document.getElementById("worldPreview").innerHTML=html;document.getElementById("worldCards").innerHTML=html}
+function selectWorld(e){const card=e.target.closest("[data-world]");if(!card)return;const world=WORLDS.find(w=>w.id===card.dataset.world);if(world){game.world=world;showScreen("gameScreen");document.getElementById("gameOverlay").classList.remove("hidden");document.getElementById("overlayTitle").textContent="READY TO RUN?";document.getElementById("overlayBtn").textContent="▶  BEGIN RUN";draw()}}
+renderWorlds();refreshStats();document.getElementById("worldPreview").addEventListener("click",e=>{selectWorld(e);if(e.target.closest("[data-world]"))showScreen("gameScreen")});document.getElementById("worldCards").addEventListener("click",selectWorld);
+document.getElementById("playBtn").onclick=()=>{showScreen("gameScreen");game.world=WORLDS[0];document.getElementById("gameOverlay").classList.remove("hidden");draw()};
+document.getElementById("worldsBtn").onclick=()=>showScreen("worldScreen");document.getElementById("allWorldsBtn").onclick=()=>showScreen("worldScreen");document.querySelectorAll(".backBtn").forEach(b=>b.onclick=()=>showScreen("homeScreen"));
+document.getElementById("overlayBtn").onclick=()=>{if(game.paused){togglePause()}else startGame(game.world)};
+document.getElementById("pauseBtn").onclick=togglePause;document.getElementById("quitBtn").onclick=()=>{game.running=false;showScreen("homeScreen");refreshStats()};
+document.getElementById("againBtn").onclick=()=>{showScreen("gameScreen");startGame(game.world)};document.getElementById("menuBtn").onclick=()=>{showScreen("homeScreen");refreshStats()};
+document.addEventListener("keydown",e=>{if(["Space","ArrowUp","ArrowDown"].includes(e.code))e.preventDefault();if(e.code==="Space"||e.code==="ArrowUp")jump();if(e.code==="ArrowDown")slide();if(e.code==="Escape"||e.code==="KeyP")togglePause()});
+document.getElementById("mobileJump").onpointerdown=jump;document.getElementById("mobileSlide").onpointerdown=slide;
+canvas.addEventListener("pointerdown",e=>{if(e.offsetY>canvas.clientHeight*.65)slide();else jump()});
+let muted=false;document.getElementById("soundBtn").onclick=e=>{muted=!muted;e.currentTarget.textContent=muted?"♪̸":"♫"};
